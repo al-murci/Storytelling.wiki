@@ -8,6 +8,7 @@
 
 ## MODELADO DE DATOS
 
+### Extracción y Limpieza
 Para el modelado de datos, se extrajo y se cargó la base de "Ask A Manager Salary Survey 2021" en Google sheets. Para la limpieza de datos, se hizo de forma manual y medante scripts.
 
 ![](https://github.com/al-murci/Storytelling/blob/main/Estructura%20Datos%20Base%20Original.png) 
@@ -22,11 +23,15 @@ Para el caso de la variable CIUDAD, dado que eran al rededor de 3.000 diferentes
 
 ![](https://github.com/al-murci/Storytelling/blob/main/CiudadCorregida.png)
 
+### Bases Adicionales
+
 Se creo tambien una tabla adicional de TASAS con las tasas de cambio a corte de 8 de febrero de 2021 de todas las monedas. La idea con ellas es cruzarlas tambien en un motor de SQL (BigQry) para poder crear una base unica con todos los insumos requeridos.
 
 ![](https://github.com/al-murci/Storytelling/blob/main/Tasas.png)
 
 Teniendo ya las tasas, y luego de haberlas cargado en el servidor, seprocede a hacer los JOIN en SQL y así crear los campos SALARIO_ANUAL_PESOS, OTROS_INGRESOSL_PESOS,TOTAL_INGRESOS_PESOS.
+
+### Limpieza/Modificaciones adicionales
 
 En este paso, tambien se hace limpieza mediante escripts de algunas variables como EXPERIENCIA_LABORAL y RAZA.
 
@@ -34,9 +39,13 @@ A continuación se muestra el qry ejecutado:
 
 ![](https://github.com/al-murci/Storytelling/blob/main/Qry.png)
 
+### Generación d ela base Final
+
 Ya con estos campos nuevos, la base queda con esta estructura.
 
 ![](https://github.com/al-murci/Storytelling/blob/main/Estructura%20Datos%20Base%20Modificada.png) 
+
+### Tablero de control
 
 Después de realizar el modelado de los datos elaboré un dashboard que contiene los siguientes módulos:  
 
