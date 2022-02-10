@@ -22,15 +22,33 @@ Para el caso de la variable CIUDAD, dado que eran al rededor de 3.000 diferentes
 
 ![](https://github.com/al-murci/Storytelling/blob/main/CiudadCorregida.png)
 
-Limpiar los campos de “Country” y “City” para homogenizar los nombres de los lugares. 
+Se creo tambien una tabla adicional de TASAS con las tasas de cambio a corte de 8 de febrero de 2021 de todas las monedas. La idea con ellas es cruzarlas tambien en un motor de SQL (BigQry) para poder crear una base unica con todos los insumos requeridos.
 
-Crear 2 campos nuevos: “salario_anual” y “compensaciones” convirtiendo sueldos y compensaciones a Pesos Colombianos basados en la tasa de cambio del día que hacen el ejercicio. 
+![](https://github.com/al-murci/Storytelling/blob/main/Tasas.png)
 
-Crear un campo adicional sumando salario anual y compensaciones en pesos colombianos.  
+Teniendo ya las tasas, y luego de haberlas cargado en el servidor, seprocede a hacer los JOIN en SQL y así crear los campos SALARIO_ANUAL_PESOS, OTROS_INGRESOSL_PESOS,TOTAL_INGRESOS_PESOS.
 
+En este paso, tambien se hace limpieza mediante escripts de algunas variables como EXPERIENCIA_LABORAL y RAZA.
 
+A continuación se muestra el qry ejecutado:
+
+![](https://github.com/al-murci/Storytelling/blob/main/Qry.png)
+
+Ya con estos campos nuevos, la base queda con esta estructura.
 
 ![](https://github.com/al-murci/Storytelling/blob/main/Estructura%20Datos%20Base%20Modificada.png) 
+
+Después de realizar el modelado de los datos elaboré un dashboard que contiene los siguientes módulos:  
+
+Módulo 1: Contador básico con total de respuestas. Como plus tambien hay una tarjeta con el salario promedio en pesos colombianos de toda la base.
+
+Módulo 2: Mapa el cual se muestra sólo por países. 
+
+Módulo 3: Relación industria y promedio de salario. Se usó la visualización de Tarjeta de Varias filas, combinada con barras horizontales.
+
+Módulo 4: Libre – se hizó una grafica por GENERO, CARGO, MONEDAS,RAZA, NIVEL EDUCATIVO Y EXPERIENCIA LABORAL.
+
+Créditos a la base de datos, incluir la fecha en la que extraenla TRM.
 
 ![](https://github.com/al-murci/Storytelling/blob/main/Tablero%20Storytelling%20-%20S3_page-0001.jpg) 
 
