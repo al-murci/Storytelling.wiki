@@ -48,7 +48,9 @@ Módulo 3: Relación industria y promedio de salario. Se usó la visualización 
 
 Módulo 4: Libre – se hizó una grafica por GENERO, CARGO, MONEDAS,RAZA, NIVEL EDUCATIVO Y EXPERIENCIA LABORAL.
 
-Créditos a la base de datos, incluir la fecha en la que extraenla TRM.
+Créditos: Se incluyó a la base de datos la fecha en la que se estrajo la tasa de cambio.
+
+A continuación se muestra el tablero realizado en Power BI con cada uno de los módulos anteriormente enunciados.
 
 ![](https://github.com/al-murci/Storytelling/blob/main/Tablero%20Storytelling%20-%20S3_page-0001.jpg) 
 
